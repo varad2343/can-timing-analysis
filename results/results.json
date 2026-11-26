@@ -1,0 +1,44 @@
+{
+ "rows": [
+  {
+   "load": 0.5,
+   "schedulable_percent": 100.0,
+   "observed_over_bound": 0.9368541808433285
+  },
+  {
+   "load": 0.6,
+   "schedulable_percent": 100.0,
+   "observed_over_bound": 0.9367361780317641
+  },
+  {
+   "load": 0.7,
+   "schedulable_percent": 100.0,
+   "observed_over_bound": 0.934311856559904
+  },
+  {
+   "load": 0.8,
+   "schedulable_percent": 100.0,
+   "observed_over_bound": 0.9336382763286498
+  },
+  {
+   "load": 0.85,
+   "schedulable_percent": 98.66666666666667,
+   "observed_over_bound": 0.926542571330311
+  },
+  {
+   "load": 0.9,
+   "schedulable_percent": 70.66666666666667,
+   "observed_over_bound": 0.9327837827002021
+  },
+  {
+   "load": 0.95,
+   "schedulable_percent": 7.333333333333333,
+   "observed_over_bound": 0.9209541930685543
+  }
+ ],
+ "frames": {
+  "mean": 114.29515,
+  "max_seen": 121,
+  "bound": 135
+ }
+}
