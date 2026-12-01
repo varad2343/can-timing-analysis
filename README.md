@@ -1,5 +1,7 @@
 # CAN Bus Timing Analysis
 
+![can-timing-analysis technical overview](docs/figure.jpg)
+
 **Subject: Automotive Electronics / Algorithms**
 
 Worst-case response-time analysis of CAN messages, checked against a frame encoder and bus simulator.
